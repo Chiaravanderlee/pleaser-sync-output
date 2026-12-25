@@ -1,1 +1,10 @@
 ﻿ID,Handle,Command,Title,Variant ID,Variant Command,Variant SKU,Variant Inventory Policy,Metafield: custom.back_in_stock_date [date],Metafield: custom.back_in_stock [single_line_text_field],Tags,Tags Command,Metafield: custom.clearance_sale [boolean]
+7180453052552,fla409-b-m,MERGE,Fabulicious Flair 409,41048639733896,MERGE,FLA409/B/M 35 (US-5),deny,2027-01-24,24.01.2027-checken,,,
+7180453052552,fla409-b-m,MERGE,Fabulicious Flair 409,41048639799432,MERGE,FLA409/B/M 37 (US-7),continue,,,,,
+7216476422280,asp609-r-m,MERGE,Pleaser Aspire 609,41048471666824,MERGE,ASP609/R/M 35 (US-5),continue,2027-04-26,26.04.2027-checken,,,
+7219161563272,sky308-c-hpch,MERGE,Pleaser Sky 308,41048805671048,MERGE,SKY308/C/HPCH 35 (US-5),continue,2027-01-25,25.01.2027-checken,,,
+7219161563272,sky308-c-hpch,MERGE,Pleaser Sky 308,41048805834888,MERGE,SKY308/C/HPCH 38 (US-8),continue,,,,,
+7224507236488,rev709-b-m,MERGE,Pleaser Revolver 709,41048767070344,MERGE,REV709/B/M 35 (US-5),continue,2027-02-08,08.02.2027-checken,,,
+7224507236488,rev709-b-m,MERGE,Pleaser Revolver 709,41048767103112,MERGE,REV709/B/M 36 (US-6),continue,,,,,
+8442061062491,demonia-cam109-bvl,MERGE,DemoniaCult Camel 109,46775354982747,MERGE,CAM109/BVL 36 (US-6),continue,2027-02-04,04.02.2027-checken,,,
+8442061062491,demonia-cam109-bvl,MERGE,DemoniaCult Camel 109,46775355179355,MERGE,CAM109/BVL 42/43 (US-12),continue,,,,,
