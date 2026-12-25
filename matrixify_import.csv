@@ -1,15 +1,1 @@
 ﻿ID,Handle,Command,Title,Variant ID,Variant Command,Variant SKU,Variant Inventory Policy,Metafield: custom.back_in_stock_date [date],Metafield: custom.back_in_stock [single_line_text_field],Tags,Tags Command,Metafield: custom.clearance_sale [boolean]
-7179820269704,tra518-b,MERGE,DemoniaCult Trashville 518,47059093291355,MERGE,*SR* TRA518/B 36 (US-4) UNISEX,continue,2027-01-18,18.01.2027-checken,,,
-7179820269704,tra518-b,MERGE,DemoniaCult Trashville 518,47059093455195,MERGE,TRA518/B 41 (US-9) UNISEX,continue,,,,,
-7180157878408,emi114-bca-vl,MERGE,DemoniaCult Emily 114,41040241393800,MERGE,EMI114/BCA-VL 36 (US-6),continue,2027-01-21,21.01.2027-checken,,,
-7180157878408,emi114-bca-vl,MERGE,DemoniaCult Emily 114,41040241590408,MERGE,EMI114/BCA-VL 42/43 (US-12),continue,,,,,
-7201764737160,flam808srs-c-b,MERGE,Pleaser Flamingo 808SRS,41048694358152,MERGE,FLAM808SRS/C/B 35 (US-5),continue,2027-01-24,24.01.2027-checken,,,
-7201764737160,flam808srs-c-b,MERGE,Pleaser Flamingo 808SRS,41048694489224,MERGE,FLAM808SRS/C/B 39 (US-9),continue,,,,,
-7208895185032,flam2051fs-bfs-m,MERGE,Pleaser Flamingo 2051FS,41048672600200,MERGE,FLAM2051FS/BFS/M 36 (US-6),continue,,xx checken,,,
-7208895185032,flam2051fs-bfs-m,MERGE,Pleaser Flamingo 2051FS,41048672665736,MERGE,FLAM2051FS/BFS/M 38 (US-8),deny,,,,,
-7214763212936,ado709-hp-m,MERGE,Pleaser Adore 709,41048431263880,MERGE,ADO709/HP/M 35 (US-5),continue,2027-04-19,19.04.2027-checken,,,
-7217780785288,flam1020-r-m,MERGE,Pleaser Flamingo 1020,41048648188040,MERGE,FLAM1020/R/M 35 (US-5),continue,2027-01-09,09.01.2027-checken,,,
-7217780785288,flam1020-r-m,MERGE,Pleaser Flamingo 1020,41048648286344,MERGE,FLAM1020/R/M 38 (US-8),deny,,,,,
-7220277248136,fab1005-bpu,MERGE,Pleaser Pink Label Fab 1005,41048632721544,MERGE,FAB1005/BPU 39 (US-9),continue,2027-04-26,26.04.2027-checken,,,
-7220277248136,fab1005-bpu,MERGE,Pleaser Pink Label Fab 1005,41048632950920,MERGE,FAB1005/BPU 47/48 (US-16),continue,,,,,
-8762290045275,pleaser-ado3021gp-llg-m,MERGE,Pleaser Adore 3021GP,47604248871259,MERGE,ADO3021GP/LLG/M 38 (US-8),deny,,*checken,,MERGE,true
