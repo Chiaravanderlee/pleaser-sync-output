@@ -1,11 +1,1 @@
 ﻿ID,Handle,Command,Title,Variant ID,Variant Command,Variant SKU,Variant Inventory Policy,Metafield: custom.back_in_stock_date [date],Metafield: custom.back_in_stock [single_line_text_field],Tags,Tags Command,Metafield: custom.clearance_sale [boolean]
-7181030359176,smitt10-wbpt,MERGE,Pin Up Couture Smitten 10,41048822939784,MERGE,SMITT10/WBPT 35 (US-5),continue,2027-03-22,22.03.2027-checken,,,
-7181030359176,smitt10-wbpt,MERGE,Pin Up Couture Smitten 10,41048823103624,MERGE,SMITT10/WBPT 40 (US-10),continue,,,,,
-7210069917832,ado708ls-c-b,MERGE,Pleaser Adore 708LS,41048420548744,MERGE,ADO708LS/C/B 35 (US-5),continue,2027-01-25,25.01.2027-checken,,,
-7210069917832,ado708ls-c-b,MERGE,Pleaser Adore 708LS,41048420614280,MERGE,ADO708LS/C/B 37 (US-7),deny,,,,,
-7217031938184,del600sk-02-bca-nw,MERGE,Pleaser Delight 600SK-02,41048562499720,MERGE,DEL600SK-02/BCA/NW 35 (US-5),deny,2027-01-12,12.01.2027-checken,,,
-7217031938184,del600sk-02-bca-nw,MERGE,Pleaser Delight 600SK-02,41048562598024,MERGE,DEL600SK-02/BCA/NW 38 (US-8),continue,,,,,
-7219738476680,clas01-bppu,MERGE,Pleaser Classique 01,41048512299144,MERGE,CLAS01/BPPU 35 (US-5),continue,2027-05-17,17.05.2027-checken,,,
-7219738476680,clas01-bppu,MERGE,Pleaser Classique 01,41048512462984,MERGE,CLAS01/BPPU 40 (US-10),continue,,,,,
-7234731147400,bey3028-w-m,MERGE,Pleaser Beyond 3028,41048907350152,MERGE,BEY3028/W/M 35 (US-5),continue,,xx checken,,,
-7234731147400,bey3028-w-m,MERGE,Pleaser Beyond 3028,41048907448456,MERGE,BEY3028/W/M 38 (US-8),continue,,,,,
